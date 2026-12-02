@@ -1,0 +1,16 @@
+numpy
+pandas
+pyarrow
+scipy
+statsmodels
+patsy
+scikit-learn
+numba
+h5py
+matplotlib
+seaborn
+pyspark
+torch
+pytest
+build
+wheel
